@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>
+        CHECK YOUR MOOD 
+    </h1>
+    <a href="../index.html">back</a>
+    <h2 id="bottom"></h2>
+    <a href="#top">go to bottom</a>
+    <h2>
+        FILL THE FORM 
+    </h2>
+    <p>
+         A form is a structured document used to <strong> collect, organize, and record information in a clear and systematic
+     way.</strong> It typically includes labeled sections or fields where individuals can provide <em> specific details, such
+      as names, dates, addresses, or responses to questions.</em> Forms are widely used in schools, businesses, and
+       organizations to ensure consistency and accuracy in data collection. <em> They can be in paper or digital format and  
+     are designed to make processes like registration, applications, and surveys more efficient and easy to manage.</em>
+    </p>
+    <p>
+        <img src="../assert - Copy/all emogi.jpg" alt="feeling" width="800" >
+    </p>
+    <fieldset>
+        <legend>contact deatail</legend>
+        <ul>
+            <p>
+                <li>
+                    username
+                    <br>
+                    <input type="text" name="username"  maxlength="15" minlength="10" placeholder="username" required>
+                </li>
+            </p>
+            <p>
+                <li>
+                    password
+                    <br>
+                    <input type="password" name="password" maxlength="10" minlength="10" placeholder="password" required>
+                </li>
+            </p>
+            <p>
+                <li>
+                    email
+                    <br>
+                    <input type="email" name="email" maxlength="20" minlength="10" placeholder="abs@gamil.com" required>
+                </li>
+            </p>
+        </ul>
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>set your data of birth</legend>
+        <p>
+                <h3>
+                    set your age
+                </h3>
+                <label for="username"> departure date</label>
+                <input type="date" name="depart"/>
+                <h3>
+                    discribe your feeling 
+                </h3>
+                <textarea name="text " placeholder="text you feeling that how would you feel now" rows="15" cols="40"></textarea>
+                
+             </p>
+    </fieldset>
+    <label for="gerder">Select your gender</label>
+    <select name="gender" id="gender">
+        <option value="male">male</option>
+        <option value="female">female</option>
+        <option value="other">other</option>
+    </select>
+
+    <label for="city">Select your city:</label>
+<select id="city" name="city">
+  <option value="karachi">Karachi</option>
+  <option value="lahore">Lahore</option>
+  <option value="islamabad">Islamabad</option>
+  <option value="quetta">Quetta</option>
+  <option value="peshawer">Peshawer</option>
+  <option value="sukur">sukur</option>
+</select> 
+<br>
+<fieldset>
+    <legend>
+        positive feeling
+        <img src="../assert - Copy/happy.jpg" alt="positive" width="100">
+    </legend>
+    <input type="radio" name="pf" value="pf">Happy
+    <br>
+    <input type="radio" name="pf" value="pf">Excited
+    <br>
+    <input type="radio" name="pf" value="pf">Relaxed
+    <br>
+    <input type="radio" name="pf" value="pf">Proud
+    <br>
+    <input type="radio" name="pf" value="pf">Grateful
+</fieldset>
+<br>
+<fieldset>
+    <legend>Neutral feeling
+        <img src="../assert - Copy/okay.jpg" alt="neutral" width="100">
+    </legend>
+     <input type="radio" name="nf" value="nf">Okay
+     <br>
+      <input type="radio" name="nf" value="nf">Calm
+      <br>
+       <input type="radio" name="nf" value="nf">Bored
+       <br>
+        <input type="radio" name="nf" value="nf">Tired
+</fieldset>
+<br>
+<fieldset>
+    <legend>nagative feeling
+        <img src="../assert - Copy/angry.jpg" alt="nagative" width="100">
+    </legend>
+     <input type="radio" name="mf" value="mf">Sad
+     <br>
+      <input type="radio" name="mf" value="mf">Angry
+      <br>
+       <input type="radio" name="mf" value="mf">Stressed
+       <br>
+        <input type="radio" name="mf" value="mf">Confused
+        <br>
+         <input type="radio" name="mf" value="mf">Nervous
+        </fieldset>
+        <br>
+         <fieldset>
+            <legend>
+                upload 
+            </legend>
+            <p>upload your song</p>
+            <input type="file" name="user song ">
+            <input type="submit" value="upload">
+         </fieldset>
+         <br>
+         <p>Search:</p>
+         <input type="search" name="search" placeholder="enter keyword">
+         <input type="submit" value="search">
+         <br>
+         <label>
+            <h2 id="top"></h2> 
+            <br>
+            <a href="#bottom">go to top</a>
+            <br>
+            <input type="checkbox" name="subscribe" checked="checked"/>
+            sign me up for new updates
+         </label>
+         <br>
+         <input type="submit" value="submit">
+
+</body>
+</html>
+
